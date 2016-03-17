@@ -9,8 +9,8 @@ nodemon is used to automatically restart the server whenever relevant files are 
 express server with db connection.
 
 ###Commands
-####build:dev
-Starts the webpack dev-server
+####npm run build:dev
+Creates public/assets/server.js
 ####node server/index.js
 Starts the express / API server which connects to the mongodb.
 
